@@ -1,0 +1,19 @@
+
+  .imgprofile{
+    display: flex;
+    width:50%;
+    align-items: center;
+    
+  }
+  .imgprofile img{
+    border-radius: 50%;
+    width:80px;
+    margin-left: 10px;
+  }
+
+  .details{
+    display: flex;
+    justify-content: space-around;
+  }
+
+

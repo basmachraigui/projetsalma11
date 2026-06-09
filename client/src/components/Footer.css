@@ -1,0 +1,147 @@
+.footer {
+  background: linear-gradient(to right, #ecc0e0, #d88ac2);
+  padding-top: 60px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+
+  font-family: "Poppins", sans-serif;
+}
+
+/* Container */
+
+.footer-container {
+  width: 90%;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 40px;
+
+  padding-bottom: 40px;
+}
+
+/* Titles */
+
+.footer h2,
+.footer h4 {
+  color: white;
+  margin-bottom: 18px;
+  font-size: 20px;
+}
+
+/* Text */
+
+.footer p {
+  color: #fff5fc;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* Links */
+
+.footer-links a {
+  display: block;
+
+  text-decoration: none;
+  color: #fff5fc;
+
+  margin-bottom: 12px;
+  font-size: 16px;
+
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: white;
+  transform: translateX(5px);
+}
+
+/* Social Icons */
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+}
+
+.social-icons a {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+
+  font-size: 18px;
+
+  backdrop-filter: blur(8px);
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: white;
+  color: #d88ac2;
+
+  transform: translateY(-4px) scale(1.05);
+}
+
+/* Bottom */
+
+.footer-bottom {
+  text-align: center;
+
+  padding: 20px 10px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+  margin-top: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 13px;
+  color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .footer-container {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+.footer a,
+.footer a:hover,
+.footer a:focus,
+.footer a:active {
+  text-decoration: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Social icons click effect */
+
+.social-icons a {
+  border: none;
+}
+
+.social-icons a:focus,
+.social-icons a:active {
+  outline: none;
+  box-shadow: none;
+  background: white;
+  color: #d88ac2;
+}

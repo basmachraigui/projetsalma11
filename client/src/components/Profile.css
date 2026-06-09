@@ -1,0 +1,247 @@
+/* ───────────────── GLOBAL ───────────────── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom right, #fff4fb, #fce8f6);
+}
+
+/* ───────────────── PROFILE PAGE ───────────────── */
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #ecc0e0, #f8dff2);
+}
+
+/* ───────────────── MAIN CARD ───────────────── */
+.profile-container {
+  width: 950px;
+  min-height: 600px;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(15px);
+  border-radius: 35px;
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 20px 40px rgba(216, 138, 194, 0.25);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* ───────────────── LEFT SIDE ───────────────── */
+.profile-left {
+  width: 35%;
+  background: linear-gradient(180deg, #d88ac2, #c96bb0);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative circles */
+.profile-left::before,
+.profile-left::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+}
+
+.profile-left::before {
+  width: 220px;
+  height: 220px;
+  top: -80px;
+  left: -70px;
+}
+
+.profile-left::after {
+  width: 160px;
+  height: 160px;
+  bottom: -50px;
+  right: -50px;
+}
+
+/* ───────────────── PROFILE IMAGE ───────────────── */
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 6px solid rgba(255,255,255,0.7);
+  object-fit: cover;
+  margin-bottom: 25px;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: 0.4s;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+/* ───────────────── USER NAME ───────────────── */
+.profile-left h3 {
+  color: white;
+  font-size: 1.7rem;
+  margin-bottom: 30px;
+  text-align: center;
+  z-index: 2;
+  font-weight: 600;
+}
+
+/* ───────────────── LOGOUT BUTTON ───────────────── */
+.edit1-btn {
+  padding: 14px 35px;
+  border: none;
+  border-radius: 50px;
+  background: white;
+  color: #c96bb0;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s;
+  z-index: 2;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.edit1-btn:hover {
+  background: #c96bb0;
+  color: white;
+  transform: translateY(-4px);
+}
+
+/* ───────────────── RIGHT SIDE ───────────────── */
+.profile-right {
+  width: 65%;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-right h2 {
+  font-size: 2.5rem;
+  color: #c96bb0;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.profile-right h2::after {
+  content: "";
+  width: 90px;
+  height: 5px;
+  background: linear-gradient(to right, #ecc0e0, #d88ac2);
+  position: absolute;
+  left: 0;
+  bottom: -12px;
+  border-radius: 20px;
+}
+
+/* ───────────────── FORM ───────────────── */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ───────────────── INPUT GROUP ───────────────── */
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 8px;
+  color: #b45ba0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ───────────────── INPUT STYLE ───────────────── */
+.input-group input {
+  padding: 16px 18px;
+  border: 2px solid transparent;
+  border-radius: 15px;
+  background: #fff7fc;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  color: #555;
+  box-shadow: 0 5px 15px rgba(216,138,194,0.08);
+}
+
+.input-group input:focus {
+  border-color: #d88ac2;
+  background: white;
+  box-shadow: 0 8px 20px rgba(216,138,194,0.2);
+  transform: scale(1.01);
+}
+
+/* ───────────────── SAVE BUTTON ───────────────── */
+.save-btn {
+  margin-top: 20px;
+  padding: 16px;
+  border: none;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #ecc0e0, #d88ac2);
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 10px 25px rgba(216,138,194,0.25);
+}
+
+.save-btn:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #d88ac2, #c96bb0);
+}
+
+/* ───────────────── RESPONSIVE ───────────────── */
+@media (max-width: 900px) {
+  .profile-container {
+    flex-direction: column;
+    width: 95%;
+  }
+
+  .profile-left,
+  .profile-right {
+    width: 100%;
+  }
+
+  .profile-right {
+    padding: 40px 25px;
+  }
+
+  .profile-right h2 {
+    text-align: center;
+  }
+
+  .profile-right h2::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 500px) {
+  .profile-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .profile-right h2 {
+    font-size: 2rem;
+  }
+
+  .save-btn,
+  .edit1-btn {
+    width: 100%;
+  }
+}
